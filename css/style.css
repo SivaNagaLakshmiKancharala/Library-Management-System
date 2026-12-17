@@ -1,0 +1,218 @@
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #263445;
+}
+
+/* HEADER */
+
+header {
+    background-color: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background-color: #243e63;
+    padding: 16px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #f4b942;
+}
+
+/* HOMEPAGE HERO SECTION */
+
+.hero {
+    background-color: #e3ebf7;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #172b4d;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    background-color: #e49b36;
+    color: white;
+    text-decoration: none;
+    border: none;
+    padding: 13px 30px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #c77e1b;
+}
+
+/* SERVICES SECTION */
+
+.services {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #172b4d;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.service-card {
+    background-color: white;
+    width: 280px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.service-card h3 {
+    color: #243e63;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    line-height: 1.6;
+}
+
+/* LOGIN SECTION */
+
+.login-section {
+    min-height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #e3ebf7;
+}
+
+.login-box {
+    background-color: white;
+    width: 400px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+.login-box h2 {
+    text-align: center;
+    color: #172b4d;
+    margin-bottom: 12px;
+}
+
+.login-box > p {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* FORM ELEMENTS */
+
+.login-box label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+.login-box input,
+.login-box select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.login-btn {
+    width: 100%;
+    margin-top: 25px;
+}
+
+.register-link {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.register-link a {
+    color: #24558b;
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .service-card {
+        width: 100%;
+    }
+
+    .login-box {
+        width: 100%;
+    }
+}
